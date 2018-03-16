@@ -1,1 +1,2 @@
-# Known Bugs and Fixes
+### Launching CurePlease closes PlayOnline/FFXI
+This is a known problem with PlayOnline/FFXI and User Account Controls on Windows 7+ the problem occurs due to UAC's dimming option. Simply drop UAC down one level so it no longer dims the screen or install DGVodoo or equivelant.
