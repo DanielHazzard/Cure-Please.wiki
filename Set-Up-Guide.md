@@ -11,5 +11,11 @@
 
 ### Setting Up CurePlease Walkthrough
 1. First confirm all prerequisites are installed, it's suggested you re-download them and install/repair them again to confirm the installation.
-1. 
-
+1. Download the latest release from the releases link, file should be named similar to: CurePlease_v2.0.x.x.zip.
+1. Create a folder called **Cure Please** this can be placed wherever you like although it's suggested to place it on Desktop for ease, and NOT to place it in the Windower, Ashita or PlayOnline folders.
+1. Now open the folder for either Ashita or Windower, this is the folder that contains the executable and a folder called addons.
+1. Open the folder titled **addons**, leave this folder/window open and move onto the next step.
+1. Now open the Cure Please folder that you extracted the ZIP contents to, now depending on whether you use Windower or Ashita the next step changes.
+* Ashita: 
+* Windower: 
+1. ok
