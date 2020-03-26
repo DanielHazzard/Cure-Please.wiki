@@ -6,8 +6,8 @@
 * [Latest CurePlease Release](https://github.com/DanielHazzard/Cure-Please/releases)
 
 ###  Setting Up CurePlease Video Guide
-
-
+#### CurePlease Addon Installation
+#### Cure Please Executable Installation and Set-Up
 
 ### Setting Up CurePlease Walkthrough
 #### CurePlease Addon Installation
@@ -20,4 +20,4 @@
 1. **Ashita**: Open the folder entitled AshitaAddon, inside you should fine a folder title CurePlease_Addon, this folder should be dragged and dropped into the addons folder that you left open.
 1. **Windower**: Open the folder entitled WindowerAddon, inside you should fine a folder title CurePlease_Addon, this folder should be dragged and dropped into the addons folder that you left open.
 1. This concludes the addon installation.
-#### Cure Please Executable Installation
+#### Cure Please Executable Installation and Set-Up
