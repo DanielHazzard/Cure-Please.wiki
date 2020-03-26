@@ -10,4 +10,6 @@
 
 
 ### Setting Up CurePlease Walkthrough
+1. First confirm all prerequisites are installed, it's suggested you re-download them and install/repair them again to confirm the installation.
+1. 
 
