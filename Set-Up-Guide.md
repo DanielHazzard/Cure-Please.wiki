@@ -16,6 +16,6 @@
 1. Now open the folder for either Ashita or Windower, this is the folder that contains the executable and a folder called addons.
 1. Open the folder titled **addons**, leave this folder/window open and move onto the next step.
 1. Now open the Cure Please folder that you extracted the ZIP contents to, now depending on whether you use Windower or Ashita the next step changes.
-* Ashita: 
+1. * Ashita: 
 * Windower: 
-1. ok
+1. 
